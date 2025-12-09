@@ -1,0 +1,68 @@
+CaseId,Step,Role,DurationMin,Region
+HC001,Intake,Agent,9,US
+HC001,Clinical Review,Nurse,26,US
+HC001,Coding,Specialist,14,US
+HC001,Payment,Processor,12,US
+HC002,Intake,Agent,10,India
+HC002,Clinical Review,Nurse,42,India
+HC002,Coding,Specialist,18,India
+HC002,Payment,Processor,16,India
+HC003,Intake,Agent,11,UK
+HC003,Clinical Review,Nurse,23,UK
+HC003,Coding,Specialist,15,UK
+HC003,Payment,Processor,11,UK
+HC004,Intake,Agent,8,US
+HC004,Clinical Review,Nurse,32,US
+HC004,Quality Review,QA,17,US
+HC004,Payment,Processor,13,US
+IN001,First Notice of Loss,Contact Center,12,US
+IN001,Claim Setup,Claims Associate,19,US
+IN001,Coverage Verification,Analyst,21,US
+IN001,Settlement,Adjuster,27,US
+IN002,First Notice of Loss,Contact Center,9,India
+IN002,Manual Forms Collection,Back Office,29,India
+IN002,Claim Setup,Claims Associate,24,India
+IN002,Coverage Verification,Analyst,23,India
+IN002,Settlement,Adjuster,33,India
+IN003,First Notice of Loss,Contact Center,11,UK
+IN003,Claim Setup,Claims Associate,18,UK
+IN003,Coverage Verification,Analyst,19,UK
+IN003,Settlement,Adjuster,26,UK
+FI001,Application Capture,Agent,14,US
+FI001,Document Collection,Back Office,36,US
+FI001,Credit Check,System,10,US
+FI001,Underwriting,Officer,41,US
+FI001,Disbursement,Ops,21,US
+FI002,Application Capture,Agent,13,India
+FI002,Manual KYC Review,Back Office,34,India
+FI002,Document Collection,Back Office,31,India
+FI002,Credit Check,System,11,India
+FI002,Underwriting,Officer,53,India
+FI002,Disbursement,Ops,24,India
+FI003,Application Capture,Agent,12,UK
+FI003,Document Collection,Back Office,33,UK
+FI003,Credit Check,System,9,UK
+FI003,Underwriting,Officer,39,UK
+FI003,Disbursement,Ops,20,UK
+CS001,Ticket Logged,Agent,5,US
+CS001,Initial Triage,Agent,11,US
+CS001,Level 2 Review,L2 Support,29,US
+CS001,Resolution,Agent,16,US
+CS002,Ticket Logged,Agent,4,India
+CS002,Initial Triage,Agent,10,India
+CS002,Resolution,Agent,19,India
+CS003,Ticket Logged,Agent,6,UK
+CS003,Initial Triage,Agent,12,UK
+CS003,Level 2 Review,L2 Support,32,UK
+CS003,Resolution,Agent,18,UK
+HR001,Offer Accepted,Recruiter,5,US
+HR001,Document Collection,HR,31,US
+HR001,Background Check,Vendor,42,US
+HR001,IT Provisioning,IT,22,US
+HR001,Day 1 Orientation,HR,29,US
+HR002,Offer Accepted,Recruiter,4,India
+HR002,Manual Forms Collection,HR,34,India
+HR002,Document Collection,HR,30,India
+HR002,Background Check,Vendor,46,India
+HR002,IT Provisioning,IT,24,India
+HR002,Day 1 Orientation,HR,33,India

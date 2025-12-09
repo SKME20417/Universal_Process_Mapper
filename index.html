@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI-Powered Universal Process Mapper</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div>
+        <h1>AI-Powered Universal Process Mapper</h1>
+        <p class="subtitle">
+          Discover, compare, and optimize workflows across verticals using AI-driven insights.
+        </p>
+      </div>
+      <div class="badge-row">
+        <span class="badge">EXL · Concept Prototype</span>
+        <span class="badge badge-outline">AI / Process Intelligence / Ops</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <!-- LEFT: INPUT / CONFIG -->
+      <section class="panel left-panel">
+        <h2>1. Configure Analysis</h2>
+
+        <div class="field-group">
+          <label for="vertical">Business Vertical</label>
+          <select id="vertical">
+            <option value="healthcare">Healthcare – Claims Adjudication</option>
+            <option value="insurance">Insurance – FNOL & Policy Servicing</option>
+            <option value="finance">Finance – Loan Origination</option>
+            <option value="customer_service">Customer Service – Ticket Resolution</option>
+            <option value="hr">HR / Back Office – Onboarding</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label>Scenario</label>
+          <select id="scenario">
+            <option value="default">Standard Flow</option>
+            <option value="high_variation">High Variation Across Regions</option>
+            <option value="sla_risk">SLA Risk Scenario</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="goal">Optimization Goal</label>
+          <div class="pill-row" id="goal">
+            <button class="pill pill-active" data-goal="balanced">Balanced</button>
+            <button class="pill" data-goal="cost">Reduce Cost</button>
+            <button class="pill" data-goal="sla">Reduce SLA Breaches</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="logInput">
+            Event Log / SOP Snippet
+            <span class="hint">(CSV-like: CaseId,Step,Role,DurationMin,Region)</span>
+          </label>
+          <textarea
+            id="logInput"
+            rows="10"
+            placeholder="Case001,Intake,Agent,10,US&#10;Case001,Clinical Review,Nurse,25,US&#10;Case001,Payment,Processor,15,US"
+          ></textarea>
+        </div>
+
+        <!-- NEW: file upload option -->
+        <div class="field-group">
+          <label for="fileInput">
+            Upload Event Log
+            <span class="hint">(CSV/TXT with CaseId,Step,Role,DurationMin,Region)</span>
+          </label>
+          <input type="file" id="fileInput" accept=".csv,.txt" />
+          <p class="tiny-hint">
+            When you upload a file, its contents will be loaded into the text area above.
+          </p>
+        </div>
+
+        <div class="button-row">
+          <button id="loadSampleBtn" class="btn secondary">Load Sample Data</button>
+          <button id="clearBtn" class="btn ghost">Clear</button>
+          <button id="analyzeBtn" class="btn primary">Run AI Analysis</button>
+        </div>
+
+        <p class="footnote">
+          This prototype simulates AI/ML by analyzing patterns in your log data in real time.
+          In a production version, this connects to EXL’s data lakes, LLMs and process mining models.
+        </p>
+      </section>
+
+      <!-- RIGHT: OUTPUT / VISUALIZATION -->
+      <section class="panel right-panel">
+        <div class="cards">
+          <div class="card">
+            <div class="card-header">
+              <h2>2. Live Process Map</h2>
+              <span class="chip" id="caseCountChip">0 cases</span>
+            </div>
+            <div id="processMap" class="process-map-empty">
+              <p>Run analysis to see the discovered workflow steps.</p>
+            </div>
+          </div>
+
+          <div class="card two-column-card">
+            <div class="card-section">
+              <div class="card-header">
+                <h3>3. Variants & Patterns</h3>
+              </div>
+              <div id="variantsContainer" class="scrollable">
+                <p class="placeholder">
+                  Path variants (US vs India, different teams, etc.) will appear here.
+                </p>
+              </div>
+            </div>
+            <div class="card-section">
+              <div class="card-header">
+                <h3>4. AI Recommendations</h3>
+              </div>
+              <div id="aiSuggestions" class="scrollable">
+                <p class="placeholder">
+                  Optimization suggestions (automation, standardization, SLA risk) will be shown here.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card kpi-card">
+            <div class="card-header">
+              <h3>5. Key Ops KPIs (Simulated)</h3>
+            </div>
+            <div class="kpi-row" id="kpiRow">
+              <!-- KPIs will be injected here -->
+            </div>
+          </div>
+
+          <!-- Region comparison card -->
+          <div class="card region-card">
+            <div class="card-header">
+              <h3>6. Region Comparison</h3>
+              <label class="toggle">
+                <input type="checkbox" id="regionToggle" />
+                <span class="toggle-slider"></span>
+                <span class="toggle-label">Show comparison</span>
+              </label>
+            </div>
+            <div id="regionCompareBody" class="scrollable">
+              <p class="placeholder">
+                Enable comparison to see per-region performance and path differences.
+              </p>
+            </div>
+          </div>
+
+          <!-- LLM narrative stub card -->
+          <div class="card llm-card">
+            <div class="card-header">
+              <h3>7. AI Narrative (LLM Stub)</h3>
+              <button id="llmExplainBtn" class="btn secondary btn-compact">
+                Generate Narrative
+              </button>
+            </div>
+            <div id="llmNarrative" class="scrollable">
+              <p class="placeholder">
+                Click "Generate Narrative" to see how an LLM could summarize this process for a client.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
